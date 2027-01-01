@@ -1,0 +1,8 @@
+
+{
+  "name": "RAD CITY USD",
+  "symbol": "RCUSD",
+  "decimals": 18,
+  "erc20": true,
+  "logo": "./icons/eip155:56/erc20:0x390f9d132514fbe98d8DA12C7195d12548Cb1120.png"
+}
